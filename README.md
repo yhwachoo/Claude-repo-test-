@@ -21,6 +21,10 @@ Este repositorio reúne, organiza y amplía el contenido de las presentaciones d
 ### ❓ Banco de preguntas
 - [Preguntas y respuestas de repaso](docs/preguntas/banco-preguntas.md)
 
+### 📝 Pruebas de práctica
+- [Prueba 2 — práctica (mismo formato Prueba 1)](docs/pruebas/prueba-2-practica.md)
+- [Pauta de respuestas — Prueba 2](docs/pruebas/prueba-2-pauta.md)
+
 ## Cómo usar este material
 
 1. Lee primero el **resumen consolidado** para tener el panorama general.
