@@ -12,7 +12,7 @@
 
 > **Importante:** Total **52 Puntos** de la Prueba. Escala 60%. **Nota 4.0 con 31 Puntos.**
 
-> *Prueba de práctica basada en la materia de los Módulos IV y V (Modelo OSI, CIS Controls, OWASP Top 10, SOC, SIEM, Zero Trust y Cloud Computing). Mismo formato y puntaje que la Prueba 1.*
+> *Prueba de práctica basada en la materia de los Módulos IV y V (Modelo OSI, CIS Controls, OWASP Top 10, SOC, SIEM, Zero Trust, Cloud Computing y DevSecOps). Mismo formato y puntaje que la Prueba 1.*
 
 ---
 
@@ -25,11 +25,11 @@
 - (c) Un dispositivo de red que enruta paquetes entre redes distintas.
 - (d) Una norma de cifrado aplicada únicamente en la capa de aplicación.
 
-**2. ¿Cuál es el orden correcto de las PDU desde la capa de Transporte hasta la capa Física?**
-- (a) Datos → Segmentos → Paquetes → Tramas → Bits
-- (b) Segmentos → Paquetes → Tramas → Bits
-- (c) Bits → Tramas → Paquetes → Segmentos
-- (d) Paquetes → Segmentos → Tramas → Bits
+**2. En el modelo de servicio en la nube, ¿qué administra el cliente bajo PaaS?**
+- (a) Solo el hardware y la virtualización.
+- (b) Únicamente las aplicaciones y los datos.
+- (c) Todo el stack, desde la red hasta las aplicaciones.
+- (d) Nada; el proveedor administra todo, incluidos los datos.
 
 **3. ¿Cuántos Controles, Safeguards e Implementation Groups define CIS Controls v8.1?**
 - (a) 20 Controles, 171 Safeguards y 4 Implementation Groups
@@ -37,11 +37,11 @@
 - (c) 18 Controles, 130 Safeguards y 2 Implementation Groups
 - (d) 14 Controles, 100 Safeguards y 3 Implementation Groups
 
-**4. Respecto a CIS, ¿cuál afirmación es correcta?**
-- (a) Los Controles indican CÓMO configurar técnicamente cada tecnología; los Benchmarks indican QUÉ proteger.
-- (b) Los Controles indican QUÉ proteger (política y procesos); los Benchmarks indican CÓMO configurar técnicamente una tecnología específica.
-- (c) Controles y Benchmarks son sinónimos.
-- (d) Los Benchmarks solo aplican a sistemas operativos Windows.
+**4. En DevSecOps, ¿qué describe mejor el principio "Shift Left" y la prueba SAST?**
+- (a) Mover la seguridad al final del desarrollo y probar solo en producción.
+- (b) Mover la seguridad a etapas tempranas; SAST analiza el código fuente estático sin ejecutarlo.
+- (c) Externalizar la seguridad a un proveedor; SAST prueba la app en ejecución.
+- (d) Eliminar las pruebas de seguridad para acelerar los despliegues.
 
 **5. En la metodología del OWASP Top 10, ¿cómo se calcula el riesgo?**
 - (a) Riesgo = Explotabilidad + Detectabilidad
@@ -80,7 +80,7 @@
 
 **4.** Una organización adopta **CIS Controls v8.1**. Explique en qué consisten los **3 Implementation Groups (IG1, IG2, IG3)**: a quién está dirigido cada uno y un ejemplo de safeguard típico de cada nivel. **(6 Puntos: 2 pts c/u)**
 
-**5.** De la **Actividad I**, donde cada grupo realizó una presentación en clases (Modelo OSI, CIS Controls, OWASP Top 10, SOC, SIEM, Zero Trust), **compare brevemente 2 temas** de las presentaciones realizadas, indicando objetivo, en qué se diferencian y cómo se relacionan. **(10 Puntos: 5 pts c/u)**
+**5.** De la **Actividad I**, donde cada grupo realizó una presentación en clases (Modelo OSI, CIS Controls, OWASP Top 10, SOC, SIEM, Zero Trust, DevSecOps), **compare brevemente 2 temas** de las presentaciones realizadas, indicando objetivo, en qué se diferencian y cómo se relacionan. **(10 Puntos: 5 pts c/u)**
 
 **6.** En un **SOC**, el auditor debe verificar controles críticos. Explique **al menos 2** de los siguientes, ya sean: la **gestión de falsos positivos** (fatiga de alertas), las **métricas de tiempo de respuesta** (MTTD y MTTR) o la **visibilidad y cobertura** (puntos ciegos). **(6 Puntos: 3 pts c/u)**
 

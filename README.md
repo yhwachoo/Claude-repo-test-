@@ -17,6 +17,7 @@ Este repositorio reúne, organiza y amplía el contenido de las presentaciones d
 5. [SIEM — Security Information and Event Management](docs/material-estudio/05-siem.md)
 6. [Zero Trust — Confianza Cero](docs/material-estudio/06-zero-trust.md)
 7. [Cloud Computing y modelos de servicio (Módulo V)](docs/material-estudio/07-cloud-modulo-v.md)
+8. [DevSecOps (DevOps + Security)](docs/material-estudio/08-devsecops.md)
 
 ### ❓ Banco de preguntas
 - [Preguntas y respuestas de repaso](docs/preguntas/banco-preguntas.md)

@@ -103,6 +103,18 @@ Modelos de servicio según responsabilidad cliente/proveedor (analogía de la pi
 
 ---
 
+## 8. DevSecOps
+
+Integración **nativa y continua de la seguridad** en todo el ciclo de vida del software; evolución de DevOps basada en el principio **"Shift Left"** (mover la seguridad a etapas tempranas) y en la **responsabilidad compartida** (sin silos).
+
+- **Seguridad por fase:** SAST (codificar), pruebas en cada commit (construir), DAST y pentesting (pruebas), IaC segura (desplegar), monitoreo continuo (monitorear).
+- **Auditoría:** pipelines listos para auditoría (evidencia automática), **trazabilidad** (ticket→commit→build→deploy), **Policy-as-Code** (bloquea despliegues que incumplen reglas) y cumplimiento continuo en CI/CD (ISO 27001, PCI DSS).
+- **Casos:** Netflix (Security Monkey), Capital One (MTTD −78%), Adobe (OPA, US$1.8M/año ahorrados).
+
+→ [Detalle](../material-estudio/08-devsecops.md)
+
+---
+
 ## Cómo se conectan los temas
 
 - El **Modelo OSI** da el lenguaje para ubicar controles de red por capa.

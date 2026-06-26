@@ -9,9 +9,9 @@
 | # | Respuesta | Justificación |
 |---|-----------|---------------|
 | 1 | **(b)** | OSI es un **modelo de referencia** de 7 capas de la **ISO** para estandarizar la comunicación entre sistemas heterogéneos; no es un protocolo ni un dispositivo. |
-| 2 | **(b)** | Desde Transporte hacia abajo: **Segmentos (4) → Paquetes (3) → Tramas (2) → Bits (1)**. (a) incluye "Datos", que es la PDU de capas 5-7. |
+| 2 | **(b)** | En **PaaS** el cliente administra solo **aplicaciones y datos**; el proveedor administra desde el runtime hacia abajo. El cliente siempre conserva sus datos e identidades. |
 | 3 | **(b)** | CIS Controls v8.1: **18 Controles, 153 Safeguards, 3 Implementation Groups**. |
-| 4 | **(b)** | Los **Controles** dicen **QUÉ** proteger; los **Benchmarks** dicen **CÓMO** configurar técnicamente una tecnología. |
+| 4 | **(b)** | **Shift Left** = mover la seguridad a etapas tempranas; **SAST** analiza el **código fuente estático** (sin ejecutarlo). DAST, en cambio, prueba la app en ejecución. |
 | 5 | **(c)** | **Riesgo = Promedio de probabilidad de ocurrir × Impacto** (factores: explotabilidad, prevalencia, detectabilidad, impacto). |
 | 6 | **(a)** | Niveles de madurez del SOC: **Reactivo (1) → Proactivo (2) → Optimizado (3)**. (c) corresponde al CAT FFIEC. |
 | 7 | **(b)** | SIEM = **SIM** (información/histórico) + **SEM** (eventos/tiempo real). |

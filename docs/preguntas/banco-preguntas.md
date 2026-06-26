@@ -164,6 +164,28 @@ Preguntas de repaso por tema. Las respuestas están en bloques colapsables (`<de
 
 ---
 
+## 8. DevSecOps
+
+**8.1. ¿Qué es DevSecOps y de qué enfoque evoluciona?**
+<details><summary>Respuesta</summary>Es la integración nativa y continua de la seguridad en todo el ciclo de vida del software. Evoluciona de DevOps, sumándole la seguridad de forma automatizada en todas las etapas.</details>
+
+**8.2. ¿Qué significa el principio "Shift Left"?**
+<details><summary>Respuesta</summary>Mover la seguridad hacia las etapas tempranas del desarrollo, en lugar de dejarla al final, para detectar y corregir vulnerabilidades cuanto antes (menor costo y riesgo).</details>
+
+**8.3. ¿Qué diferencia hay entre SAST y DAST?**
+<details><summary>Respuesta</summary>SAST analiza el código fuente estático (sin ejecutarlo), en la fase de codificación. DAST prueba la aplicación en ejecución (caja negra), simulando ataques reales, en la fase de pruebas.</details>
+
+**8.4. ¿Qué es "Policy-as-Code" y para qué sirve en auditoría?**
+<details><summary>Respuesta</summary>Definir las políticas de seguridad/normativas como código para que el sistema evalúe automáticamente cada cambio; si una regla no se cumple, bloquea el despliegue antes de producción. Hace el cumplimiento repetible y auditable.</details>
+
+**8.5. ¿Por qué se dice que en DevSecOps la responsabilidad es compartida?**
+<details><summary>Respuesta</summary>Porque elimina los silos: la seguridad deja de ser tarea exclusiva de un equipo y pasa a ser responsabilidad de desarrollo, operaciones y seguridad por igual.</details>
+
+**8.6. Menciona un caso práctico de DevSecOps y su resultado.**
+<details><summary>Respuesta</summary>Capital One: integró IaC + AWS Inspector/GuardDuty/Qualys en CI/CD → MTTD reducido 78% y auditorías 90% más rápidas. (También: Netflix con Security Monkey; Adobe con OPA, ahorrando US$1.8M/año.)</details>
+
+---
+
 ## Preguntas integradoras
 
 **I.1. ¿Cómo se relacionan SIEM, SOC y SOAR?**
